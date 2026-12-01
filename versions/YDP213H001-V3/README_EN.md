@@ -44,7 +44,6 @@
 | ---- | ---- |
 | Datasheet | [`ST_7305_V0_2_d0b99d9cdb.pdf`](./datasheets/ST_7305_V0_2_d0b99d9cdb.pdf) |
 | Datasheet | [`YDP213H001-V3.pdf`](./datasheets/YDP213H001-V3.pdf) |
-| Datasheet | [`YDP_213_H001_V3_056ab92f80.pdf`](./datasheets/YDP_213_H001_V3_056ab92f80.pdf) |
 | CAD file | [`YDP213H001-V3.dwg`](./cad/YDP213H001-V3.dwg) |
 | Adapter materials | [`PCB-高反屏转接板.pdf`](./adapter/PCB-%E9%AB%98%E5%8F%8D%E5%B1%8F%E8%BD%AC%E6%8E%A5%E6%9D%BF.pdf) |
 
